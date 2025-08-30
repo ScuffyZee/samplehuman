@@ -1,115 +1,24 @@
 import Image from "next/image";
 import { Geist, Geist_Mono } from "next/font/google";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export default function Home() {
   return (
-    <div
-      className={`${geistSans.className} ${geistMono.className} font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20`}
-    >
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              pages/index.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+    <div>
+      <p>
+        
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam sed leo eu lorem vehicula tristique. In volutpat vitae quam et tincidunt. Donec iaculis, libero eu facilisis imperdiet, nibh mi convallis magna, non posuere erat neque ut est. Nulla laoreet eget tellus non bibendum. Quisque lacus lectus, egestas a justo ac, vehicula rutrum odio. Fusce quam libero, aliquam vitae faucibus non, egestas nec dui. Sed consequat elit at euismod porttitor. Praesent hendrerit nibh enim, at aliquet neque mollis sed. Donec vel fermentum ante. Vestibulum in purus lorem.
+
+Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Morbi sagittis lacinia nulla, ac tincidunt turpis maximus sed. Maecenas vel congue mi. Ut sagittis turpis scelerisque volutpat cursus. Nullam sed pretium ipsum. Etiam quis massa sapien. Cras eu magna orci. Maecenas nibh ante, venenatis vitae massa at, sagittis sodales velit. Mauris condimentum tempus pellentesque. In hac habitasse platea dictumst. Vivamus eget diam consectetur, dictum ex vel, tincidunt odio. Sed lobortis, metus varius facilisis lacinia, elit eros consequat tortor, vitae porta arcu magna convallis metus. Aenean libero sem, eleifend nec magna ut, semper consectetur sapien.
+
+Nullam a nulla ipsum. Sed congue mauris nec aliquam ullamcorper. Suspendisse volutpat efficitur dignissim. Integer pellentesque nunc in mauris convallis scelerisque. Mauris tristique tristique dapibus. Praesent nibh mi, auctor consectetur eleifend at, tempor vel sapien. Nam facilisis augue ut hendrerit blandit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vestibulum ante lectus, luctus nec pharetra quis, rutrum vitae sem. Aliquam et ex sit amet libero commodo feugiat quis a tortor. Duis quam nisi, tincidunt vel tincidunt id, porta nec metus. Morbi massa ligula, mattis id vestibulum vel, consequat vel ex. Phasellus purus justo, ornare eu purus in, feugiat posuere tortor. Aenean sit amet volutpat nisi, a elementum sem.
+
+Interdum et malesuada fames ac ante ipsum primis in faucibus. Quisque nisl lacus, pulvinar id lobortis sit amet, auctor in nunc. Vivamus nec metus consequat, rutrum nisi eu, cursus magna. Pellentesque malesuada, sapien tristique lobortis ultricies, diam tortor consectetur nisl, sed mollis nibh nibh at augue. Aenean feugiat sit amet purus et tristique. Vivamus vestibulum vel justo tristique varius. Etiam sem nisl, cursus ut tempus quis, feugiat blandit magna. Sed nec magna pellentesque, blandit sem id, vehicula nisi. Cras lacinia vehicula nunc, id ullamcorper augue semper ac. Mauris rutrum nisl a eros sodales consequat at at lacus. Pellentesque porta augue dui, nec varius leo ullamcorper et. Integer pulvinar nunc at nibh finibus, at convallis lacus viverra. Morbi ut ullamcorper justo. Cras eu aliquam diam, et convallis mauris. Morbi rutrum leo et mi porttitor, placerat consectetur dui lacinia.
+
+Praesent iaculis malesuada ultricies. Ut vulputate, nibh id scelerisque tincidunt, neque nibh placerat turpis, non auctor diam eros nec ante. Pellentesque vitae urna in nisi iaculis imperdiet eget sed dui. Mauris a leo velit. Phasellus enim diam, tristique nec laoreet at, tristique cursus enim. Nam tempor erat at orci iaculis suscipit. Maecenas sagittis urna vitae mi pharetra, in elementum ante tristique. Maecenas rhoncus ornare odio nec ullamcorper. Quisque facilisis, enim ut sagittis eleifend, justo augue venenatis velit, ut malesuada est nulla non mauris. Morbi auctor, nulla at pulvinar lobortis, magna nunc commodo mauris, nec convallis nulla eros sed tortor. In gravida malesuada faucibus. Donec quam massa, tristique id aliquet sodales, suscipit a sem. Nullam vel imperdiet sapien.
+      </p>
+      
+
     </div>
   );
 }
